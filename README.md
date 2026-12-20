@@ -1,4 +1,4 @@
-# Medalytics 🏅
+# Medalytics
 
 Olympics Data Analysis and Medal Prediction using Machine Learning.
 
