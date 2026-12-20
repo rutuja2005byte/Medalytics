@@ -2,10 +2,6 @@
 
 Olympics Data Analysis and Medal Prediction using Machine Learning.
 
-## Overview
-
-Medalytics explores historical Olympic data to analyze team performance and predict medal counts using Linear Regression.
-
 ## Tech Stack
 
 - Python
